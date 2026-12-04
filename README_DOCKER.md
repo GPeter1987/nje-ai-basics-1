@@ -1,5 +1,8 @@
 # NutriLens – indítás Dockerrel, külön Python-telepítés nélkül
 
+Rövid, tanárnak szóló útmutató és ellenőrzési jegyzőkönyv:
+[docs/DOCKER_TANARI_UTMUTATO.md](docs/DOCKER_TANARI_UTMUTATO.md).
+
 ## Mire van szükség?
 
 - Működő Docker Desktop, **Linux containers** módban; Windows alatt jellemzően WSL 2-vel.
@@ -30,7 +33,7 @@ A Transformers-futtatókód megmarad, de a konténeres előkészítés nem tölt
 Háttérben indítás és várakozás a kész állapotra:
 
 ```powershell
-docker compose up -d --build --wait --wait-timeout 1800
+docker compose up -d --build --wait --wait-timeout 3600
 docker compose ps
 docker compose logs -f app
 ```
@@ -74,8 +77,8 @@ Ha az `app` állapota healthy:
 ```powershell
 docker compose exec app python -m pip check
 docker compose exec app python -m container.smoke_test
-docker compose exec app python -m pytest -m "not slow" -q -o cache_dir=/tmp/pytest-cache
-docker compose exec app python -m pytest -m slow -q -o cache_dir=/tmp/pytest-cache
+docker compose exec -e HF_HUB_OFFLINE=1 app pytest -m "not slow" -q -p no:cacheprovider
+docker compose exec -e HF_HUB_OFFLINE=1 app pytest -m slow -q -p no:cacheprovider
 ```
 
 Az eredeti kódban ismert egy CSV-újragenerálási teszthiba
@@ -100,7 +103,7 @@ A futtatási verziók a konténer `/var/lib/nutrilens/installed-versions.txt` é
 
 ```powershell
 docker compose down
-docker compose up -d --wait --wait-timeout 1800
+docker compose up -d --wait --wait-timeout 3600
 ```
 
 A sima `down` **nem törli** a modelleket és az előzményeket. Ne adjunk hozzá `--volumes`
@@ -116,7 +119,7 @@ nem kell mindent újratelepíteni. Hiányzó modellhez vagy image-hez ismét int
 - **Modellletöltési hiba:** nézzük meg a `docker compose logs app` kimenetét; ellenőrizzük a
   tárhelyet, az internetet, a proxyt, illetve a Hugging Face és az Ollama registry elérését.
   A hiba rendezése után: `docker compose up --build`.
-- **Az első indítás még nem kész:** az app healthcheck 20 perc türelmi időt ad az előkészítésre.
+- **Az első indítás még nem kész:** az app healthcheck 60 perc türelmi időt ad az előkészítésre.
   A logban az „Előkészítés kész” és a Streamlit URL-je jelzi az indítást.
 
 ## Beadás és GitHub

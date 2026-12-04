@@ -35,6 +35,7 @@ COPY eval_images/ ./eval_images/
 COPY tests/ ./tests/
 COPY container/ ./container/
 
+ENV HF_HUB_DISABLE_XET=1
 USER nutrilens
 EXPOSE 8501
 

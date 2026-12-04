@@ -32,7 +32,9 @@ def cached_models(tmp_path, monkeypatch):
         paths[model] = root
     monkeypatch.setattr(
         "huggingface_hub.snapshot_download",
-        lambda repo_id, local_files_only: str(paths[repo_id]) if local_files_only else None,
+        lambda repo_id, allow_patterns, local_files_only: (
+            str(paths[repo_id]) if local_files_only and allow_patterns else None
+        ),
     )
     return paths
 

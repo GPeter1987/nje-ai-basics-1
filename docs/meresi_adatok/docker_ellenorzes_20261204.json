@@ -1,0 +1,172 @@
+{
+  "checked_at": "2026-12-04T18:42:48.979172",
+  "docker_runtime": {
+    "started": "2026-12-04T18:33:35.280533",
+    "success": true,
+    "http_health": 200,
+    "non_root_uid": 10001,
+    "installed_versions": {
+      "altair": "6.3.0",
+      "annotated-doc": "0.0.7",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "attrs": "26.1.0",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "click": "8.5.1",
+      "cloudpickle": "3.1.3",
+      "filelock": "4.2.4",
+      "fsspec": "2026.9.0",
+      "h11": "0.16.0",
+      "hf-xet": "1.8.0",
+      "httpcore2": "2.18.0",
+      "httpx2": "2.18.0",
+      "huggingface_hub": "2.4.0",
+      "idna": "3.21",
+      "iniconfig": "2.3.1",
+      "itsdangerous": "2.2.0",
+      "Jinja2": "3.1.6",
+      "joblib": "1.6.0",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "markdown-it-py": "4.3.0",
+      "MarkupSafe": "3.0.3",
+      "mdurl": "0.1.2",
+      "mpmath": "1.3.0",
+      "narwhals": "2.30.0",
+      "networkx": "3.6.1",
+      "numpy": "2.4.6",
+      "packaging": "26.4",
+      "pandas": "3.1.1",
+      "pillow": "13.0.0",
+      "pip": "26.3",
+      "pluggy": "1.7.0",
+      "protobuf": "7.36.2",
+      "pyarrow": "26.0.1",
+      "pydantic": "2.14.4",
+      "pydantic_core": "2.50.5",
+      "pydeck": "0.9.3",
+      "Pygments": "2.21.0",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "python-multipart": "0.0.34",
+      "PyYAML": "6.0.4",
+      "referencing": "0.37.0",
+      "regex": "2026.12.2",
+      "requests": "2.34.2",
+      "rich": "15.0.0",
+      "rpds-py": "2026.9.1",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "sentence-transformers": "6.3.0",
+      "setuptools": "78.1.0",
+      "shellingham": "1.5.4",
+      "starlette": "1.10.0",
+      "streamlit": "1.67.0",
+      "sympy": "1.14.0",
+      "threadpoolctl": "3.8.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.15.0+cpu",
+      "tqdm": "4.70.1",
+      "transformers": "5.24.0",
+      "truststore": "0.10.5",
+      "typer": "0.29.3",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0",
+      "uvicorn": "0.55.0",
+      "watchdog": "7.1.1",
+      "websockets": "17.4",
+      "wheel": "0.44.0"
+    },
+    "quick_tests": {
+      "passed": 205,
+      "failed": 1,
+      "known_failure": "test_seed_is_reproducible"
+    },
+    "real_model_tests": {
+      "passed": 4,
+      "failed": 0
+    },
+    "fresh_pipeline": {
+      "ok": true,
+      "dish": "pizza",
+      "confidence": 0.9151,
+      "analysis_source": "llm",
+      "kcal_250g": 590,
+      "kcal_500g": 1180,
+      "recommendations": {
+        "similar": 5,
+        "healthier": 5,
+        "allergen_free": 5
+      },
+      "history_save": true,
+      "isolated_database": true,
+      "total_ms": 3630.9
+    },
+    "streamlit_ui": {
+      "ok": true,
+      "tabs": 3,
+      "exceptions": 0,
+      "fresh_llm": true,
+      "history_save": true,
+      "settings_invalidation": true,
+      "kcal_500g": 1180
+    },
+    "container_recreation_and_volume_persistence": {
+      "ok": true,
+      "database_before": {
+        "foods": 201,
+        "history": 0,
+        "analysis_cache": 6
+      },
+      "database_after": {
+        "foods": 201,
+        "history": 0,
+        "analysis_cache": 6
+      }
+    },
+    "finished": "2026-12-04T18:34:54.575896"
+  },
+  "fresh_hf_download": {
+    "started": "2026-12-04T18:34:11.688654",
+    "finished": "2026-12-04T18:38:04.207771",
+    "seconds": 232.5,
+    "empty_hf_cache": true,
+    "hf_xet_disabled": true,
+    "exit_code": 0,
+    "success": true,
+    "scope": "ViT and MiniLM fresh downloads and real load checks; no preexisting model cache and no host Python packages"
+  },
+  "guide_pages": 4,
+  "guide_layout": [
+    {
+      "page": 1,
+      "font_size": 10.7,
+      "content_bottom": 728.580078125
+    },
+    {
+      "page": 2,
+      "font_size": 10.7,
+      "content_bottom": 544.3800048828125
+    },
+    {
+      "page": 3,
+      "font_size": 10.7,
+      "content_bottom": 629.16015625
+    },
+    {
+      "page": 4,
+      "font_size": 9.6,
+      "content_bottom": 763.0000610351562
+    }
+  ],
+  "source_sha256": {
+    "Dockerfile": "463a5620f3c729cbf326c0a67385d2e15a87deba49a00a7c476776fa704f5ec2",
+    "compose.yaml": "4e2ec563e91c13523e2b84d3619eed4555c9424f8edf6bb33748c5ddfb85631e",
+    "container\\start.py": "d9de07cbe07568384a33c3c014a2a506c8fd8a4857c0a68cfed49686f632688f",
+    "container\\requirements.lock": "07a9926335de18c5391ad8cda90a96df48daa40251315c7bd23946ec118b0204"
+  }
+}

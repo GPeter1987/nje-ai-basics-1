@@ -54,7 +54,9 @@ def hf_models_cached() -> bool:
     }
     for model, names in required.items():
         try:
-            snapshot = Path(snapshot_download(repo_id=model, local_files_only=True))
+            snapshot = Path(
+                snapshot_download(repo_id=model, allow_patterns=names, local_files_only=True)
+            )
         except (LocalEntryNotFoundError, FileNotFoundError):
             return False
         if not all((snapshot / name).is_file() for name in names):
