@@ -1,0 +1,573 @@
+{
+  "date": "2026-11-23",
+  "image": "samples/pizza.jpg",
+  "backend": "ollama",
+  "fresh_analysis": true,
+  "pipeline": {
+    "grams": 250.0,
+    "mode": "similar",
+    "recognition": {
+      "key": "pizza",
+      "name_en": "Pizza",
+      "name_hu": "Pizza",
+      "score": 0.9151,
+      "top3": [
+        {
+          "key": "pizza",
+          "name_en": "Pizza",
+          "name_hu": "Pizza",
+          "score": 0.9151
+        },
+        {
+          "key": "bruschetta",
+          "name_en": "Bruschetta",
+          "name_hu": "Bruschetta",
+          "score": 0.0134
+        },
+        {
+          "key": "lasagna",
+          "name_en": "Lasagna",
+          "name_hu": "Lasagne",
+          "score": 0.0079
+        }
+      ],
+      "is_confident": true,
+      "manually_selected": false,
+      "image_hash": "d6f95933e87707aab0e134fadd0e274c00f75dd339595c12187d4f29498e4e37"
+    },
+    "analysis": {
+      "dish": "pizza",
+      "category": "main course",
+      "cuisine": "Italian",
+      "main_ingredients": [
+        "dough",
+        "tomato sauce",
+        "cheese",
+        "vegetables"
+      ],
+      "cooking_method": "cooked in a hot oven",
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "flavor_profile": [
+        "savory",
+        "crispy"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "description": "A round bread dough topped with tomato sauce, cheese, and various vegetables baked until golden and bubbly.",
+      "nutrition_estimate_per_100g": null,
+      "source": "llm"
+    },
+    "nutrition": {
+      "dish_key": "pizza",
+      "grams": 250.0,
+      "kcal": 590,
+      "protein": 20.7,
+      "carbs": 70.3,
+      "fat": 24.7,
+      "is_estimate": false
+    },
+    "recommendations": [
+      {
+        "key": "tomato_pasta",
+        "name_en": "Tomato pasta",
+        "name_hu": "Paradicsomos tészta",
+        "similarity": 0.7515254616737366,
+        "kcal_100g": 144.85,
+        "kcal_diff_100g": -91.2,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -91.2 kcal/100 g."
+      },
+      {
+        "key": "vegetable_lasagna",
+        "name_en": "Vegetable lasagna",
+        "name_hu": "Zöldséges lasagne",
+        "similarity": 0.743182361125946,
+        "kcal_100g": 128.55,
+        "kcal_diff_100g": -107.5,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -107.5 kcal/100 g."
+      },
+      {
+        "key": "garlic_bread",
+        "name_en": "Garlic bread",
+        "name_hu": "Fokhagymás kenyér",
+        "similarity": 0.7388489842414856,
+        "kcal_100g": 327.8,
+        "kcal_diff_100g": 91.7,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: +91.7 kcal/100 g."
+      },
+      {
+        "key": "ravioli",
+        "name_en": "Ravioli",
+        "name_hu": "Ravioli",
+        "similarity": 0.7352743744850159,
+        "kcal_100g": 117.75,
+        "kcal_diff_100g": -118.3,
+        "shared_items": [
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -118.3 kcal/100 g."
+      },
+      {
+        "key": "spinach_pasta",
+        "name_en": "Spinach pasta",
+        "name_hu": "Spenótos tészta",
+        "similarity": 0.7308177351951599,
+        "kcal_100g": 150.8,
+        "kcal_diff_100g": -85.3,
+        "shared_items": [
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -85.3 kcal/100 g."
+      }
+    ],
+    "steps": [
+      {
+        "name": "1. Ételfelismerés (ViT, Food-101)",
+        "input": {
+          "threshold": 0.5,
+          "image_size": [
+            575,
+            640
+          ],
+          "image_hash": "d6f95933e87707aab0e134fadd0e274c00f75dd339595c12187d4f29498e4e37"
+        },
+        "output": {
+          "key": "pizza",
+          "name_en": "Pizza",
+          "name_hu": "Pizza",
+          "score": 0.9151,
+          "top3": [
+            {
+              "key": "pizza",
+              "name_en": "Pizza",
+              "name_hu": "Pizza",
+              "score": 0.9151
+            },
+            {
+              "key": "bruschetta",
+              "name_en": "Bruschetta",
+              "name_hu": "Bruschetta",
+              "score": 0.0134
+            },
+            {
+              "key": "lasagna",
+              "name_en": "Lasagna",
+              "name_hu": "Lasagne",
+              "score": 0.0079
+            }
+          ],
+          "is_confident": true,
+          "manually_selected": false,
+          "image_hash": "d6f95933e87707aab0e134fadd0e274c00f75dd339595c12187d4f29498e4e37"
+        },
+        "duration_ms": 4225.3,
+        "ok": true,
+        "error": null,
+        "note": null
+      },
+      {
+        "name": "2. Elemzés (Qwen2.5-1.5B)",
+        "input": {
+          "key": "pizza",
+          "name_en": "Pizza",
+          "name_hu": "Pizza",
+          "score": 0.9151,
+          "top3": [
+            {
+              "key": "pizza",
+              "name_en": "Pizza",
+              "name_hu": "Pizza",
+              "score": 0.9151
+            },
+            {
+              "key": "bruschetta",
+              "name_en": "Bruschetta",
+              "name_hu": "Bruschetta",
+              "score": 0.0134
+            },
+            {
+              "key": "lasagna",
+              "name_en": "Lasagna",
+              "name_hu": "Lasagne",
+              "score": 0.0079
+            }
+          ],
+          "is_confident": true,
+          "manually_selected": false,
+          "image_hash": "d6f95933e87707aab0e134fadd0e274c00f75dd339595c12187d4f29498e4e37"
+        },
+        "output": {
+          "dish": "pizza",
+          "category": "main course",
+          "cuisine": "Italian",
+          "main_ingredients": [
+            "dough",
+            "tomato sauce",
+            "cheese",
+            "vegetables"
+          ],
+          "cooking_method": "cooked in a hot oven",
+          "allergens": [
+            "gluten",
+            "milk"
+          ],
+          "flavor_profile": [
+            "savory",
+            "crispy"
+          ],
+          "dietary_tags": [
+            "vegetarian"
+          ],
+          "description": "A round bread dough topped with tomato sauce, cheese, and various vegetables baked until golden and bubbly.",
+          "nutrition_estimate_per_100g": null,
+          "source": "llm"
+        },
+        "duration_ms": 2633.6,
+        "ok": true,
+        "error": null,
+        "note": null
+      },
+      {
+        "name": "Tápérték-számítás (adatbázis)",
+        "input": {
+          "dish_key": "pizza",
+          "grams": 250
+        },
+        "output": {
+          "dish_key": "pizza",
+          "grams": 250.0,
+          "kcal": 590,
+          "protein": 20.7,
+          "carbs": 70.3,
+          "fat": 24.7,
+          "is_estimate": false
+        },
+        "duration_ms": 2.6,
+        "ok": true,
+        "error": null,
+        "note": null
+      },
+      {
+        "name": "3. Ajánlás (all-MiniLM-L6-v2)",
+        "input": {
+          "analysis": {
+            "dish": "pizza",
+            "category": "main course",
+            "cuisine": "Italian",
+            "main_ingredients": [
+              "dough",
+              "tomato sauce",
+              "cheese",
+              "vegetables"
+            ],
+            "cooking_method": "cooked in a hot oven",
+            "allergens": [
+              "gluten",
+              "milk"
+            ],
+            "flavor_profile": [
+              "savory",
+              "crispy"
+            ],
+            "dietary_tags": [
+              "vegetarian"
+            ],
+            "description": "A round bread dough topped with tomato sauce, cheese, and various vegetables baked until golden and bubbly.",
+            "nutrition_estimate_per_100g": null,
+            "source": "llm"
+          },
+          "mode": "similar",
+          "k": 5
+        },
+        "output": [
+          {
+            "key": "tomato_pasta",
+            "name_en": "Tomato pasta",
+            "name_hu": "Paradicsomos tészta",
+            "similarity": 0.7515254616737366,
+            "kcal_100g": 144.85,
+            "kcal_diff_100g": -91.2,
+            "shared_items": [
+              "savory",
+              "vegetarian"
+            ],
+            "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -91.2 kcal/100 g."
+          },
+          {
+            "key": "vegetable_lasagna",
+            "name_en": "Vegetable lasagna",
+            "name_hu": "Zöldséges lasagne",
+            "similarity": 0.743182361125946,
+            "kcal_100g": 128.55,
+            "kcal_diff_100g": -107.5,
+            "shared_items": [
+              "savory",
+              "vegetarian"
+            ],
+            "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -107.5 kcal/100 g."
+          },
+          {
+            "key": "garlic_bread",
+            "name_en": "Garlic bread",
+            "name_hu": "Fokhagymás kenyér",
+            "similarity": 0.7388489842414856,
+            "kcal_100g": 327.8,
+            "kcal_diff_100g": 91.7,
+            "shared_items": [
+              "savory",
+              "vegetarian"
+            ],
+            "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: +91.7 kcal/100 g."
+          },
+          {
+            "key": "ravioli",
+            "name_en": "Ravioli",
+            "name_hu": "Ravioli",
+            "similarity": 0.7352743744850159,
+            "kcal_100g": 117.75,
+            "kcal_diff_100g": -118.3,
+            "shared_items": [
+              "vegetarian"
+            ],
+            "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -118.3 kcal/100 g."
+          },
+          {
+            "key": "spinach_pasta",
+            "name_en": "Spinach pasta",
+            "name_hu": "Spenótos tészta",
+            "similarity": 0.7308177351951599,
+            "kcal_100g": 150.8,
+            "kcal_diff_100g": -85.3,
+            "shared_items": [
+              "vegetarian"
+            ],
+            "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -85.3 kcal/100 g."
+          }
+        ],
+        "duration_ms": 2405.7,
+        "ok": true,
+        "error": null,
+        "note": null
+      }
+    ]
+  },
+  "total_ms": 9267.2,
+  "modes": {
+    "similar": [
+      {
+        "key": "tomato_pasta",
+        "name_en": "Tomato pasta",
+        "name_hu": "Paradicsomos tészta",
+        "similarity": 0.7515254616737366,
+        "kcal_100g": 144.85,
+        "kcal_diff_100g": -91.2,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -91.2 kcal/100 g."
+      },
+      {
+        "key": "vegetable_lasagna",
+        "name_en": "Vegetable lasagna",
+        "name_hu": "Zöldséges lasagne",
+        "similarity": 0.743182361125946,
+        "kcal_100g": 128.55,
+        "kcal_diff_100g": -107.5,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -107.5 kcal/100 g."
+      },
+      {
+        "key": "garlic_bread",
+        "name_en": "Garlic bread",
+        "name_hu": "Fokhagymás kenyér",
+        "similarity": 0.7388489842414856,
+        "kcal_100g": 327.8,
+        "kcal_diff_100g": 91.7,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: +91.7 kcal/100 g."
+      },
+      {
+        "key": "ravioli",
+        "name_en": "Ravioli",
+        "name_hu": "Ravioli",
+        "similarity": 0.7352743744850159,
+        "kcal_100g": 117.75,
+        "kcal_diff_100g": -118.3,
+        "shared_items": [
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -118.3 kcal/100 g."
+      },
+      {
+        "key": "spinach_pasta",
+        "name_en": "Spinach pasta",
+        "name_hu": "Spenótos tészta",
+        "similarity": 0.7308177351951599,
+        "kcal_100g": 150.8,
+        "kcal_diff_100g": -85.3,
+        "shared_items": [
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -85.3 kcal/100 g."
+      }
+    ],
+    "healthier": [
+      {
+        "key": "tomato_pasta",
+        "name_en": "Tomato pasta",
+        "name_hu": "Paradicsomos tészta",
+        "similarity": 0.7515254616737366,
+        "kcal_100g": 144.85,
+        "kcal_diff_100g": -91.2,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -91.2 kcal/100 g."
+      },
+      {
+        "key": "vegetable_lasagna",
+        "name_en": "Vegetable lasagna",
+        "name_hu": "Zöldséges lasagne",
+        "similarity": 0.743182361125946,
+        "kcal_100g": 128.55,
+        "kcal_diff_100g": -107.5,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -107.5 kcal/100 g."
+      },
+      {
+        "key": "ravioli",
+        "name_en": "Ravioli",
+        "name_hu": "Ravioli",
+        "similarity": 0.7352743744850159,
+        "kcal_100g": 117.75,
+        "kcal_diff_100g": -118.3,
+        "shared_items": [
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -118.3 kcal/100 g."
+      },
+      {
+        "key": "spinach_pasta",
+        "name_en": "Spinach pasta",
+        "name_hu": "Spenótos tészta",
+        "similarity": 0.7308177351951599,
+        "kcal_100g": 150.8,
+        "kcal_diff_100g": -85.3,
+        "shared_items": [
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: vegetáriánus Energiaeltérés: -85.3 kcal/100 g."
+      },
+      {
+        "key": "lasagna",
+        "name_en": "Lasagna",
+        "name_hu": "Lasagne",
+        "similarity": 0.7185425758361816,
+        "kcal_100g": 169.8,
+        "kcal_diff_100g": -66.3,
+        "shared_items": [
+          "cheese",
+          "savory"
+        ],
+        "reason": "Közös összetevők/címkék: sajt, sós-fűszeres Energiaeltérés: -66.3 kcal/100 g."
+      }
+    ],
+    "allergen_free": [
+      {
+        "key": "stuffed_peppers",
+        "name_en": "Stuffed peppers",
+        "name_hu": "Töltött paprika",
+        "similarity": 0.6612287163734436,
+        "kcal_100g": 119.85,
+        "kcal_diff_100g": -116.2,
+        "shared_items": [
+          "savory"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres Energiaeltérés: -116.2 kcal/100 g. Kizárt allergének: glutén (adatbázis, AI), tej (adatbázis, AI)."
+      },
+      {
+        "key": "vegetarian_stuffed_peppers",
+        "name_en": "Vegetarian stuffed peppers",
+        "name_hu": "Lencsével töltött paprika",
+        "similarity": 0.6311636567115784,
+        "kcal_100g": 116.25,
+        "kcal_diff_100g": -119.8,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -119.8 kcal/100 g. Kizárt allergének: glutén (adatbázis, AI), tej (adatbázis, AI)."
+      },
+      {
+        "key": "steak",
+        "name_en": "Steak",
+        "name_hu": "Steak",
+        "similarity": 0.6188892722129822,
+        "kcal_100g": 250.35,
+        "kcal_diff_100g": 14.2,
+        "shared_items": [
+          "savory"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres Energiaeltérés: +14.2 kcal/100 g. Kizárt allergének: glutén (adatbázis, AI), tej (adatbázis, AI)."
+      },
+      {
+        "key": "quinoa_salad",
+        "name_en": "Quinoa salad",
+        "name_hu": "Quinoasaláta",
+        "similarity": 0.6080910563468933,
+        "kcal_100g": 107.0,
+        "kcal_diff_100g": -129.1,
+        "shared_items": [
+          "savory",
+          "vegetarian"
+        ],
+        "reason": "Közös összetevők/címkék: sós-fűszeres, vegetáriánus Energiaeltérés: -129.1 kcal/100 g. Kizárt allergének: glutén (adatbázis, AI), tej (adatbázis, AI)."
+      },
+      {
+        "key": "lemon_chicken",
+        "name_en": "Lemon chicken",
+        "name_hu": "Citromos csirke",
+        "similarity": 0.6071332693099976,
+        "kcal_100g": 179.75,
+        "kcal_diff_100g": -56.3,
+        "shared_items": [],
+        "reason": "Szemantikai hasonlóság. Energiaeltérés: -56.3 kcal/100 g. Kizárt allergének: glutén (adatbázis, AI), tej (adatbázis, AI)."
+      }
+    ]
+  },
+  "nutrition_500g": {
+    "dish_key": "pizza",
+    "grams": 500.0,
+    "kcal": 1180,
+    "protein": 41.3,
+    "carbs": 140.6,
+    "fat": 49.3,
+    "is_estimate": false
+  }
+}

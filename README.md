@@ -1,5 +1,12 @@
 # NutriLens – AI ételfelismerő és ajánló
 
+## Indítás Dockerrel
+
+A projekt gyökerében: `docker compose up --build`, majd <http://localhost:8501>.
+Az első indítás automatikusan előkészíti a modelleket és az adatbázist.
+Külön Python- vagy Ollama-telepítés nem kell a hostra; működő Docker Desktop igen.
+Részletes indítás, tesztelés, adatmegőrzés és hibaelhárítás: [README_DOCKER.md](README_DOCKER.md).
+
 Egyetemi projekt (Mesterséges intelligencia alapjai). A rendszer egy ételfotóból felismeri az ételt, strukturált elemzést készít róla, kiszámolja a tápértéket a megadott grammra, és hasonló, egészségesebb vagy allergénmentes alternatívákat ajánl egy saját adatbázisból.
 
 ## A lánc

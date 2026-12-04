@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "threshold": 0.5,
+    "images_total": 60,
+    "images_failed": 0,
+    "food101_images": 54,
+    "other_images": 6,
+    "top1_accuracy_pct": 92.6,
+    "top3_accuracy_pct": 98.1,
+    "mean_confidence_correct": 0.981,
+    "mean_confidence_wrong": 0.717,
+    "flagged_pct_food101": 1.9,
+    "accuracy_when_not_flagged_pct": 94.3,
+    "confident_but_wrong": 3,
+    "flagged_pct_other": 50.0,
+    "mean_duration_ms": 74.115
+  },
+  "thresholds": [
+    {
+      "threshold": 0.2,
+      "flagged_pct_food101": 0.0,
+      "accuracy_when_not_flagged_pct": 92.6,
+      "flagged_pct_other": 16.7
+    },
+    {
+      "threshold": 0.3,
+      "flagged_pct_food101": 0.0,
+      "accuracy_when_not_flagged_pct": 92.6,
+      "flagged_pct_other": 16.7
+    },
+    {
+      "threshold": 0.4,
+      "flagged_pct_food101": 1.9,
+      "accuracy_when_not_flagged_pct": 94.3,
+      "flagged_pct_other": 16.7
+    },
+    {
+      "threshold": 0.5,
+      "flagged_pct_food101": 1.9,
+      "accuracy_when_not_flagged_pct": 94.3,
+      "flagged_pct_other": 50.0
+    },
+    {
+      "threshold": 0.6,
+      "flagged_pct_food101": 3.7,
+      "accuracy_when_not_flagged_pct": 96.2,
+      "flagged_pct_other": 50.0
+    },
+    {
+      "threshold": 0.7,
+      "flagged_pct_food101": 5.6,
+      "accuracy_when_not_flagged_pct": 96.1,
+      "flagged_pct_other": 66.7
+    },
+    {
+      "threshold": 0.8,
+      "flagged_pct_food101": 5.6,
+      "accuracy_when_not_flagged_pct": 96.1,
+      "flagged_pct_other": 66.7
+    }
+  ]
+}

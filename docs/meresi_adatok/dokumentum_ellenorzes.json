@@ -1,0 +1,139 @@
+{
+  "pdf_pages": 22,
+  "embedded_image_occurrences": 10,
+  "all_chapter_start_pages_verified": true,
+  "page_details": [
+    {
+      "page": 1,
+      "chapter": "NutriLens",
+      "characters": 851,
+      "images": 1
+    },
+    {
+      "page": 2,
+      "chapter": "Olvasói útmutató és tartalom",
+      "characters": 1842,
+      "images": 0
+    },
+    {
+      "page": 3,
+      "chapter": "1. A megoldandó probléma és a projekt célja",
+      "characters": 1920,
+      "images": 0
+    },
+    {
+      "page": 4,
+      "chapter": "2. Választott projekttípus és működési módok",
+      "characters": 1579,
+      "images": 1
+    },
+    {
+      "page": 5,
+      "chapter": "3. Rendszerarchitektúra és technológiák",
+      "characters": 1531,
+      "images": 1
+    },
+    {
+      "page": 6,
+      "chapter": "4. Gaál Péter feladatrésze: képfelismerés",
+      "characters": 1450,
+      "images": 1
+    },
+    {
+      "page": 7,
+      "chapter": "5. Gaál Péter feladatrésze: integráció és naplózás",
+      "characters": 1926,
+      "images": 0
+    },
+    {
+      "page": 8,
+      "chapter": "6. Nagy Zsolt feladatrésze: strukturált Qwen-elemzés",
+      "characters": 1947,
+      "images": 0
+    },
+    {
+      "page": 9,
+      "chapter": "7. Nagy Zsolt feladatrésze: ellenőrzések és nyelvi megjelenítés",
+      "characters": 2029,
+      "images": 0
+    },
+    {
+      "page": 10,
+      "chapter": "8. Szarvas Attila feladatrésze: adatok és tápérték",
+      "characters": 1550,
+      "images": 1
+    },
+    {
+      "page": 11,
+      "chapter": "9. Szarvas Attila feladatrésze: MiniLM-ajánlómotor",
+      "characters": 1929,
+      "images": 0
+    },
+    {
+      "page": 12,
+      "chapter": "10. Szarvas Attila feladatrésze: magyar felhasználói felület",
+      "characters": 1479,
+      "images": 1
+    },
+    {
+      "page": 13,
+      "chapter": "11. Felhasználói folyamat és az eredmények értelmezése",
+      "characters": 1539,
+      "images": 1
+    },
+    {
+      "page": 14,
+      "chapter": "12. A Pipeline nézet és az ajánlások magyarázata",
+      "characters": 1351,
+      "images": 1
+    },
+    {
+      "page": 15,
+      "chapter": "13. Előzmények és napi összesítés",
+      "characters": 1762,
+      "images": 1
+    },
+    {
+      "page": 16,
+      "chapter": "14. Csapatmunka: ki hogyan oldotta meg a feladatot?",
+      "characters": 1765,
+      "images": 1
+    },
+    {
+      "page": 17,
+      "chapter": "15. Telepítés és reprodukálható indítás",
+      "characters": 1806,
+      "images": 0
+    },
+    {
+      "page": 18,
+      "chapter": "16. Tesztstratégia és helyi ellenőrzések",
+      "characters": 1833,
+      "images": 0
+    },
+    {
+      "page": 19,
+      "chapter": "17. Felismerési pontosság: újrafuttatott mérés",
+      "characters": 1699,
+      "images": 0
+    },
+    {
+      "page": 20,
+      "chapter": "18. Konkrét példa: ugyanaz az étel három ajánlási módban",
+      "characters": 1906,
+      "images": 0
+    },
+    {
+      "page": 21,
+      "chapter": "19. Korlátok, hibák és továbbfejlesztési irányok",
+      "characters": 2131,
+      "images": 0
+    },
+    {
+      "page": 22,
+      "chapter": "20. Források, modellek és képlicencek",
+      "characters": 2662,
+      "images": 0
+    }
+  ]
+}

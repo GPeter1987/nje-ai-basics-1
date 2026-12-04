@@ -1,0 +1,49 @@
+name: nutrilens
+
+services:
+  ollama:
+    image: ollama/ollama:0.40.19@sha256:7e8c7ba387b11b09dcce1eff1118b1ab433564ed263434a7730c209f2ee346f4
+    platform: linux/amd64
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+      OLLAMA_NUM_PARALLEL: "1"
+    volumes:
+      - ollama-models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 15s
+    restart: unless-stopped
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    platform: linux/amd64
+    init: true
+    environment:
+      NUTRILENS_LLM_BACKEND: ollama
+      NUTRILENS_OLLAMA_URL: http://ollama:11434
+      NUTRILENS_DB_PATH: /var/lib/nutrilens/nutrilens.db
+      HF_HOME: /var/cache/huggingface
+    ports:
+      - "127.0.0.1:${NUTRILENS_PORT:-8501}:8501"
+    volumes:
+      - app-data:/var/lib/nutrilens
+      - huggingface-models:/var/cache/huggingface
+    depends_on:
+      ollama:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=4).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20m
+
+volumes:
+  app-data:
+  huggingface-models:
+  ollama-models:
